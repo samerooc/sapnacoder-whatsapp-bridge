@@ -1,0 +1,30 @@
+{
+  "name": "whatsapp-http-bridge",
+  "version": "1.0.0",
+  "description": "Lightweight Node.js WhatsApp-to-HTTP bridge powered by Baileys with QR authentication and a secret-protected REST API.",
+  "main": "index.js",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "whatsapp",
+    "baileys",
+    "http-bridge",
+    "rest-api",
+    "nodejs",
+    "otp"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/samerooc/whatsapp-http-bridge.git"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "^6.7.18",
+    "express": "^4.21.2",
+    "pino": "^9.6.0",
+    "qrcode": "^1.5.4"
+  }
+}
